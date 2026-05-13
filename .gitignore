@@ -1,0 +1,37 @@
+# IDE & Metadata
+.metadata/
+.vscode/
+.idea/
+*.iml
+*.project
+*.classpath
+.settings/
+
+# Java/Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+.classpath
+.project
+.springBeans
+*.log
+
+# Node/React
+UISpringMongodb/node_modules/
+UISpringMongodb/build/
+UISpringMongodb/.env
+UISpringMongodb/npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Build outputs
+dist/
+build/
